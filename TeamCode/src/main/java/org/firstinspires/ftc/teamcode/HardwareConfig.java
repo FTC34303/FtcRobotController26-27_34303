@@ -24,7 +24,6 @@ public class HardwareConfig {
         eesub.init(MyOpMode.hardwareMap);
 
     }
-
     public void main() {
         drive.drive(MyOpMode.gamepad1.right_stick_x, -MyOpMode.gamepad1.left_stick_y);
         double bearing = aprilTag.getBearing();
