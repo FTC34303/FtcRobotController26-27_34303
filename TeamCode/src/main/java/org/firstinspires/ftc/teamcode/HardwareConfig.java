@@ -5,14 +5,14 @@ import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 
 public class HardwareConfig {
 
-    OpMode MyOpMode;
+    LinearOpMode MyOpMode;
 
     drivesubsystem drive = new drivesubsystem();
     Apriltagsubsyestem aprilTag = new Apriltagsubsyestem();
 
     everythingelsesubsystem eesub = new everythingelsesubsystem();
 
-    public HardwareConfig(OpMode undersquareOpMode) {
+    public HardwareConfig(LinearOpMode undersquareOpMode) {
         this.MyOpMode = undersquareOpMode;
         init();
     }
@@ -35,7 +35,7 @@ public class HardwareConfig {
             }
             // Run with encoder and set all motors
 
-            drive.turntoAngle((int) bearing, right);
+            this.turntoAngle((int) bearing, right, MyOpMode);
             // Run without encoders
 
         }
