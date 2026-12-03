@@ -27,9 +27,9 @@ public class HardwareConfig {
     public void main() {
         drive.drive(MyOpMode.gamepad1.right_stick_x, -MyOpMode.gamepad1.left_stick_y);
         double bearing = aprilTag.getBearing();
-        if (MyOpMode.gamepad1.a&& bearing != Double.POSITIVE_INFINITY){
+        if (MyOpMode.gamepad2.aWasPressed() && bearing != Double.POSITIVE_INFINITY){
             boolean right = false;
-            if (bearing < 0){
+            if (bearing > 0){
                 right = true;
             }
             // Run with encoder and set all motors
